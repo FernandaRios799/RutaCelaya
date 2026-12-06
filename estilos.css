@@ -1,0 +1,125 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: linear-gradient(to bottom right, #0f2027, #203a43, #2c5364);
+}
+
+.titulo {
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo-panel {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.etiqueta {
+    -fx-text-fill: #cfd8dc;
+    -fx-font-size: 13px;
+}
+
+.panel {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+    -fx-background-radius: 16;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-radius: 16;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 20, 0, 0, 6);
+}
+
+.tarjeta {
+    -fx-background-color: rgba(0, 0, 0, 0.25);
+    -fx-background-radius: 14;
+    -fx-padding: 14;
+}
+
+.tarjeta-valor {
+    -fx-text-fill: #00e5c0;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.tarjeta-texto {
+    -fx-text-fill: #b0bec5;
+    -fx-font-size: 12px;
+}
+
+.punto {
+    -fx-fill: #0f2027;
+    -fx-stroke: #00c9a7;
+    -fx-stroke-width: 4;
+}
+
+.punto-inicio {
+    -fx-stroke: #4facfe;
+}
+
+.punto-fin {
+    -fx-fill: #ff6b6b;
+    -fx-stroke: #ff6b6b;
+}
+
+.parada-nombre {
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+}
+
+.conector {
+    -fx-background-color: linear-gradient(to right, #00c9a7, #4facfe);
+    -fx-background-radius: 3;
+}
+
+.tramo-dato {
+    -fx-text-fill: #a5d8ff;
+    -fx-font-size: 11px;
+}
+
+.boton {
+    -fx-background-color: #00c9a7;
+    -fx-text-fill: #012;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 9 16;
+    -fx-cursor: hand;
+}
+
+.boton:hover {
+    -fx-background-color: #00e5c0;
+}
+
+.boton-peligro {
+    -fx-background-color: #ff6b6b;
+    -fx-text-fill: white;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #ff8787;
+}
+
+.toggle-button {
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-padding: 8 14;
+    -fx-cursor: hand;
+}
+
+.toggle-button:selected {
+    -fx-background-color: #4facfe;
+    -fx-text-fill: #012;
+    -fx-font-weight: bold;
+}
+
+.scroll-pane,
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.mensaje {
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 13px;
+}
